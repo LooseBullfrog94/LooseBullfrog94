@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey folks, I'm LooseBullfrog94 🎸
 
-<!--
-**LooseBullfrog94/LooseBullfrog94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Java
 
-Here are some ideas to get you started:
+> Greetings! Android developer | Vietnamese, French & a bit of Norwegian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 🌱 Learning Malay and Swedish
+- 💬 Ask me about developer tooling
+- 🗣️ Native Finnish, learning Bulgarian
+- 🔭 Currently building a tool that scratches my own itch
+
+### Things I'm into
+
+- type systems
+- debugging
+
+### Right now
+
+- 🧪 Exploring performance
+- 📚 Learning Python and Bash
+- 🔨 Building a home lab setup
+
+_Feel free to reach out if something here resonates._
